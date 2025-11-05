@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516554152855",
+    "project_id": "rkmessenger-6cb9e",
+    "storage_bucket": "rkmessenger-6cb9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516554152855:android:8ecb456eed89a017e002d2",
+        "android_client_info": {
+          "package_name": "com.rahul.rkmessenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEnpi-NmXi9qzWngHkKXjvxdRplfpTf-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
